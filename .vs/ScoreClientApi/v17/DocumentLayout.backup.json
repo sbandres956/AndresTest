@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\application\\handler\\validationclienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:application\\handler\\validationclienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\application\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:application\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\infraestructure\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:infraestructure\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\infraestructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:infraestructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\application\\abstraction\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:application\\abstraction\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\application\\dtos\\clientserviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:application\\dtos\\clientserviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\infraestructure\\commands\\validationclientcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:infraestructure\\commands\\validationclientcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\domain\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:domain\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\architecture.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:architecture.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\application\\dtos\\clientresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:application\\dtos\\clientresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|c:\\users\\wgualpa\\source\\repos\\proyectos\\scoreclientapi\\application\\dtos\\clientrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AD2DE-0F08-48F9-99D4-4F8EE00240C7}|ScoreClientApi.csproj|solutionrelative:application\\dtos\\clientrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientServiceResponse.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientServiceResponse.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ClientServiceResponse.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientServiceResponse.cs",
+              "RelativeToolTip": "Application\\DTOs\\ClientServiceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:39:07.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IService.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\Abstraction\\IService.cs",
+              "RelativeDocumentMoniker": "Application\\Abstraction\\IService.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\Abstraction\\IService.cs",
+              "RelativeToolTip": "Application\\Abstraction\\IService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:37:52.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Infraestructure\\Service.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Service.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Infraestructure\\Service.cs",
+              "RelativeToolTip": "Infraestructure\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:34:22.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Domain\\Client.cs",
+              "RelativeDocumentMoniker": "Domain\\Client.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Domain\\Client.cs",
+              "RelativeToolTip": "Domain\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:09:40.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:06:33.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ClientDto.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:06:21.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValidationClientHandler.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\Handler\\ValidationClientHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Handler\\ValidationClientHandler.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\Handler\\ValidationClientHandler.cs",
+              "RelativeToolTip": "Application\\Handler\\ValidationClientHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:06:08.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Infraestructure\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Infraestructure\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Infraestructure\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:54:59.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:13:15.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ValidationClientCommand.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Infraestructure\\Commands\\ValidationClientCommand.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Commands\\ValidationClientCommand.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Infraestructure\\Commands\\ValidationClientCommand.cs",
+              "RelativeToolTip": "Infraestructure\\Commands\\ValidationClientCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:05:45.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ARCHITECTURE.md",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\ARCHITECTURE.md",
+              "RelativeDocumentMoniker": "ARCHITECTURE.md",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\ARCHITECTURE.md",
+              "RelativeToolTip": "ARCHITECTURE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-09T15:34:18.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClientRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ClientRequestDto.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientRequestDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ClientRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:03:50.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientResponseDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ClientResponseDto.cs",
+              "ToolTip": "C:\\Users\\wgualpa\\source\\repos\\proyectos\\ScoreClientApi\\Application\\DTOs\\ClientResponseDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ClientResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:53:10.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
